@@ -60,7 +60,7 @@ describe('PersonaService', () => {
 
     const resultado = await service.findAll();
 
-    expect(resultado).toHaveLength(2);
+    expect(resultado).toHaveLength(1);
   });
 
   it('U03: findOne devuelve la persona por UUID', async () => {

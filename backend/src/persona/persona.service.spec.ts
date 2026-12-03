@@ -75,9 +75,7 @@ describe('PersonaService', () => {
   it('U04: findOne lanza NotFoundException si no existe', async () => {
     repo.findOneBy.mockResolvedValue(null);
 
-    await expect(service.findOne(id)).rejects.toBeInstanceOf(
-      NotFoundException,
-    );
+    await expect(service.findOne(id)).rejects.toBeInstanceOf(NotFoundException);
   });
 
   it('U05: update modifica el telefono', async () => {

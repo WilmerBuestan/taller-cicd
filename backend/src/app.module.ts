@@ -5,6 +5,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { PersonaModule } from './persona/persona.module';
 import { RolModule } from './rol/rol.module';
+import { UsuarioModule } from './usuario/usuario.module';
 
 @Module({
   imports: [
@@ -29,6 +30,7 @@ import { RolModule } from './rol/rol.module';
     }),
     PersonaModule,
     RolModule,
+    UsuarioModule,
   ],
   controllers: [AppController],
   providers: [AppService],

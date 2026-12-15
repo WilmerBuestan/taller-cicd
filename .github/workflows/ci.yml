@@ -23,7 +23,7 @@ jobs:
           cache: 'npm'
           cache-dependency-path: 'backend/package-lock.json'
       - name: Instalar dependencias
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Analisis estatico con ESLint
         run: npm run lint
       - name: Pruebas unitarias y cobertura de Persona, Rol y Usuario
@@ -78,7 +78,7 @@ jobs:
           cache-dependency-path: 'backend/package-lock.json'
 
       - name: Instalar dependencias
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Ejecutar pruebas de integracion
         run: npm run test:integration
@@ -128,7 +128,7 @@ jobs:
           cache-dependency-path: backend/package-lock.json
 
       - name: Instalar dependencias
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Preparar base de autenticacion
         run: |

@@ -12,5 +12,14 @@ services:
     volumes:
       - biblioteca_pgdata:/var/lib/postgresql/data
 
+  # Lab 04: servidor SMTP de pruebas; los correos no salen al exterior
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: biblioteca-mailpit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025" # interfaz web de correos
+      - "127.0.0.1:1025:1025" # SMTP usado por NestJS
+
 volumes:
   biblioteca_pgdata:

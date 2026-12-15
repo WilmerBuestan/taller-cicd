@@ -26,4 +26,8 @@ export class Usuario {
 
   @CreateDateColumn({ type: 'timestamp' })
   fecha_creacion!: Date;
+
+  // Lab 04: la cuenta solo puede iniciar sesion tras verificar el correo (OTP)
+  @Column({ type: 'boolean', default: false })
+  correo_verificado!: boolean;
 }

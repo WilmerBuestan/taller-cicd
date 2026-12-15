@@ -1,3 +1,4 @@
+import { AuthModule } from './auth/auth.module';
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
@@ -9,6 +10,7 @@ import { UsuarioModule } from './usuario/usuario.module';
 
 @Module({
   imports: [
+    AuthModule,
     // Lee las variables del archivo .env ubicado en la raiz del proyecto
     ConfigModule.forRoot({
       isGlobal: true,
